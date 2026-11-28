@@ -1,0 +1,189 @@
+@import url("file:///C:/Users/ROBOTICA/Documents/joseth%20vargas/2da%20actividad/index.html");
+
+body {
+  background: #03886f;
+}
+
+p {
+  color: #000000;
+  font-size: 20px;
+  text-align: center;
+  font-family: "Press Start 2P", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 60%;
+}
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #071e6a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Encabezado */
+header {
+    position: relative;
+    padding: 30px;
+    overflow: hidden;
+}
+
+header h1 {
+    font-size: 3rem;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    position: relative;
+    z-index: 1;
+    background: linear-gradient(90deg, #e1e5e6, #ffffff);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: glow 1.5s infinite alternate;
+}
+
+/* Fondo animado */
+header::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 120%;
+    height: 150%;
+    background: radial-gradient(
+        circle,
+        rgba(255, 255, 255, 0.2) 0%,
+        transparent 70%
+    );
+    animation: pulse 6s infinite;
+    border-radius: 50%;
+}
+
+/* Animación del fondo */
+@keyframes pulse {
+    0% {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 1;
+    }
+    50% {
+        transform: translate(-50%, -50%) scale(1.2);
+        opacity: 0.6;
+    }
+    100% {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 1;
+    }
+}
+
+/* Brillo del título */
+@keyframes glow {
+    from {
+        text-shadow: 0 0 5px #ffffff;
+    }
+    to {
+        text-shadow: 0 0 20px #00d9ff;
+    }
+}
+
+/* Contenedor principal */
+main {
+    max-width: 600px;
+    margin: 0 auto;
+    position: relative;
+}
+
+/* Paneles */
+.panel {
+    display: none;
+    padding: 20px;
+    background-color: #e9e9f4;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    animation: fadeIn 0.5s ease;
+}
+
+/* Imágenes */
+.panel img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* Títulos */
+.panel h2 {
+    color: #071e6a;
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+/* Párrafos */
+.panel p {
+    color: black;
+    font-size: 1rem;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+/* Navegación */
+.navigation {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+/* Botones */
+.button {
+    background-color: #0077b6;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.button:hover {
+    background-color: #00a8e8;
+}
+
+/* Mostrar los siete paneles */
+#panel1:checked ~ #content-panel1,
+#panel2:checked ~ #content-panel2,
+#panel3:checked ~ #content-panel3,
+#panel4:checked ~ #content-panel4,
+#panel5:checked ~ #content-panel5,
+#panel6:checked ~ #content-panel6,
+#panel7:checked ~ #content-panel7 {
+    display: block;
+}
+
+/* Animación de entrada */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Ocultar controles */
+input[type="radio"] {
+    display: none;
+}

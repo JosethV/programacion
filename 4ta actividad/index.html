@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeria Deslizante</title>
+  <link rel="stylesheet" href="dex.css">
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div>
+    <h1>Galeria de perros</h1>
+  </div>
+
+  <div class="slider">
+    <!-- Contenedor que envuelve todas las diapositivas -->
+    <div class="slides">
+      <div class="slide">
+        <img src="img/perro 1.jpg" alt="imagen_1">
+      </div>
+      <div class="slide">
+        <img src="img/perro 2.jpg" alt="imagen_2">
+      </div>
+      <div class="slide">
+        <img src="img/perro 3.jpg" alt="imagen_3">
+      </div>
+      <div class="slide">
+        <img src="img/perro 4.jpg" alt="imagen_4">
+      </div>
+    </div>
+
+    <!-- Indicadores (4 en total, uno por cada imagen) -->
+    <div class="indicators">
+      <span class="indicator"></span>
+      <span class="indicator"></span>
+      <span class="indicator"></span>
+      <span class="indicator"></span>
+    </div>
+
+    <!-- Controles -->
+    <button class="prev">❮</button>
+    <button class="next">❯</button>
+  </div>
+
+  <!-- Script al final del body para que reconozca los elementos HTML -->
+  <script src="script.js"></script>
+</body>
+</html>
